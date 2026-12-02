@@ -37,3 +37,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Tip: break the yolk last so the run stays on the toast, not the plate.
